@@ -7,7 +7,7 @@ Docker image for writing and serving mocks with Jupyter and FastAPI.
 
 ![Demo](/docs/demo.gif)
 
-## ✨ Features
+## Features
 
 Mockbook is a simple FastAPI application with the following features:
 
@@ -16,7 +16,7 @@ Mockbook is a simple FastAPI application with the following features:
 - Preconfigured [NGINX](https://nginx.org/) **reverse proxy with a reloader** triggered by configuration file changes for flexible mocking.
 - **Preinstalled libraries** for writing mocks, such as: [factory-boy](https://github.com/FactoryBoy/factory_boy), [Faker](https://github.com/joke2k/faker)
 
-## 🚀 How to use
+## How to use
 
 To pull and run the image from [Docker Hub](https://hub.docker.com/r/lasuillard/mockbook), run:
 
@@ -44,7 +44,7 @@ graph LR
 - http://localhost:80/docs for FastAPI OpenAPI documentation
 - http://localhost:80/jupyter for the JupyterLab web UI
 
-### ⚙️ Environment variables
+### Environment variables
 
 | Key                            | Description                                                                                                                                               |
 | ------------------------------ | --------------------------------------------------------------------------------------------------------------------------------------------------------- |
@@ -56,17 +56,17 @@ graph LR
 | `NGINX_DISABLED`               | Disable the NGINX service.                                                                                                                                    |
 | `NGINX_RELOADER_DISABLED`      | Disable the NGINX reloader.                                                                                                                                   |
 
-### 📂 Mount points
+### Mount points
 
 - `/app/mockbook/notebooks` for Jupyter notebooks. The Mockbook app watches `/app/mockbook/` for changes and reloads FastAPI automatically.
 - `/app/mockbook/nginx` for NGINX configuration. The auto reloader watches this directory and reloads NGINX automatically.
 
 Please check the [examples](/examples) directory for more usage examples.
 
-## 💖 Contributing
+## Contributing
 
 Please refer to [CONTRIBUTING.md](./CONTRIBUTING.md) for more information on how to contribute to this project.
 
-## 📜 License
+## License
 
 This project is licensed under the MIT License.
